@@ -1,7 +1,7 @@
 # NoEscape Navigator — Möbius Bar
 
 **A museum of modern dark patterns inside a 1994 browser.**  
-*Lumină, nu vrăjeală. (Light, not trickery.)*
+*Lumină, nu vrăjală. (Light, not trickery, not deception.)*
 
 A single-file tribute to Netscape Navigator 1.0 — featuring the cookie bar that overrules you, the exit that won't let you leave, and the confirmshaming link. All running on Windows 95 dial-up nostalgia.
 
@@ -30,7 +30,7 @@ Browsers block unprompted audio, so the panel asks once, honestly. **Work Offlin
 |---------|---------|
 | **The Future Past** | Tonight's pour — the Suno application |
 | **The Ten Laws of A.I.** | The house rules, on the wall |
-| **GGI & Synthiosis** | The steering wheel for AGI |
+| **GGI & Synthiosis** | The steering wheel for AI |
 | **The Neogrammar Index** | New words for new failures |
 | **The Institutional Ledger** | NIST, CDAO, and other three-letter friends |
 | **Guestbook** | Pám Pám or it didn't happen |
@@ -94,7 +94,7 @@ og-image.png                link-preview image
 ## Also See
 
 - **Möbius Bar Desk** (Three AI agents checking each other on news) → https://ovidemetrian.github.io/mobiusbar/
-- **GGI Control Panel** (AGI governance framework) → https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/
+- **GGI Control Panel** (AI governance framework) → https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/
 - **My Future Past** (Audio-player résumé) → https://ovidemetrian.github.io/my-future-past/
 - **Ten Laws of AI** → https://10lawsofai.com
 - **YouTube Channel** → https://youtube.com/@mobiusbar
@@ -104,4 +104,4 @@ og-image.png                link-preview image
 **Built by Ovidiu "Ovi" Demetrian**  
 Media Content Delivery LLC · Phoenix, Arizona
 
-> "Being reachable is not a license. Light, not deception."
+> "Being reachable is not a license. Light, not trickery, not deception."
