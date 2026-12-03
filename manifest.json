@@ -1,7 +1,7 @@
 {
   "name": "Netscape · NoEscape Navigator",
   "short_name": "Netscape",
-  "description": "A 1994 Netscape tribute: a 56k modem, the Ten Laws of AI, and a museum of dark patterns. Lumină, nu vrăjeală.",
+  "description": "A 1994 Netscape tribute: a 56k modem, the Ten Laws of AI, and a museum of dark patterns. Lumină, nu vrăjală.",
   "id": "noescape-navigator",
   "start_url": "./",
   "scope": "./",
